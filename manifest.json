@@ -1,0 +1,18 @@
+{
+  "name": "My Vavoo Repo",
+  "shortName": "VavooRepo",
+  "iconUrl": "https://raw.githubusercontent.com/recloudstream/cloudstream/master/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp",
+  "manifestVersion": 1,
+  "plugins": [
+    {
+      "name": "Vavoo",
+      "id": "VavooPlugin",
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/abrahamwari/vavoo-repo/main/VavooPlugin.cs3",
+      "tvTypes": ["Movie", "TvSeries"],
+      "description": "Scrapes Vavoo Trending/Popular Movies & Series",
+      "language": "de",
+      "status": 1
+    }
+  ]
+}
